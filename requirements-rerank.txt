@@ -1,0 +1,2 @@
+# Optional: cross-encoder reranker (pulls in PyTorch, large download)
+sentence-transformers>=3.0

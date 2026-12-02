@@ -1,0 +1,8 @@
+{"question": "How do I detect when input distributions shift in production?", "source": "drift-monitoring.md"}
+{"question": "What does a PSI above 0.25 mean?", "source": "drift-monitoring.md"}
+{"question": "Why combine keyword and vector retrieval?", "source": "hybrid-search.md"}
+{"question": "What value of k is typical for reciprocal rank fusion?", "source": "hybrid-search.md"}
+{"question": "How can a PyTorch model run inside a browser?", "source": "onnx-wasm.md"}
+{"question": "Which steps reduce latency after exporting to ONNX?", "source": "onnx-wasm.md"}
+{"question": "What should happen when the LLM returns invalid JSON?", "source": "structured-outputs.md"}
+{"question": "How large should chunks be and how much overlap should they have?", "source": "chunking.md"}
